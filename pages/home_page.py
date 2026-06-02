@@ -4,7 +4,9 @@ class HomePage:
         self.page = page
 
     def navigate(self):
-        self.page.goto("https://storedemo.testdino.com/login")
+        self.page.goto(
+            "https://storedemo.testdino.com"
+        )
 
     def get_title(self):
         return self.page.title()
